@@ -2,6 +2,20 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [2.0.28](https://github.com/wittdennis/ansible-role-install-helm/compare/9b6213ecc2e7c032874bdd51a61a270480997b91..2.0.28) - 2026-12-07
+#### Bug Fixes
+- (**deps**) update dependency helm/helm to v4.3.3 - ([3c9f7b9](https://github.com/wittdennis/ansible-role-install-helm/commit/3c9f7b9f7e65f9bbeb0b0a11c1bdf511a91b309b)) - wittdennis-renovate[bot]
+#### Continuous Integration
+- (**deps**) update wittdennis/pipelines action to v2.0.78 - ([d79d53b](https://github.com/wittdennis/ansible-role-install-helm/commit/d79d53b45712c33461dd4b1688b8ee1a22aa8831)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.77 - ([e1c23ac](https://github.com/wittdennis/ansible-role-install-helm/commit/e1c23acfb29856f999fe40a3ee0c69e5563e943a)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.76 - ([0cdf44a](https://github.com/wittdennis/ansible-role-install-helm/commit/0cdf44a8dbd32478d5942bf660551e459914084d)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.75 - ([8bc47cb](https://github.com/wittdennis/ansible-role-install-helm/commit/8bc47cbf9dd9bd6c56739d6bfd14a5fbfd42642e)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.74 - ([9b6213e](https://github.com/wittdennis/ansible-role-install-helm/commit/9b6213ecc2e7c032874bdd51a61a270480997b91)) - wittdennis-renovate[bot]
+#### Miscellaneous Chores
+- (**deps**) update pre-commit hook ansible-community/ansible-lint to v26.11.1 - ([0c9f982](https://github.com/wittdennis/ansible-role-install-helm/commit/0c9f98299ec4d1d32a3b1ed7f31c1fae05bc25e1)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [2.0.27](https://github.com/wittdennis/ansible-role-install-helm/compare/54c7f9beca78f5aabd84c9701993a1ecd36d7487..2.0.27) - 2026-11-15
 #### Bug Fixes
 - (**deps**) update dependency helm/helm to v4.3.2 - ([71010ca](https://github.com/wittdennis/ansible-role-install-helm/commit/71010ca403b301ada3b8868caff9d02809408fbf)) - wittdennis-renovate[bot]
